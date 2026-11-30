@@ -1,21 +1,30 @@
 {
   "providers": {
-    "qwen-next": {
-      "baseUrl": "http://steelph0enix.framework:33333/v1",
+    "framework": {
+      "baseUrl": "http://192.168.0.185:51536/v1",
       "api": "openai-completions",
-      "apiKey": "none",
-      "compat": {
-        "supportsDeveloperRole": false,
-        "supportsReasoningEffort": false,
-        "thinkingFormat": "qwen-chat-template"
-      },
+      "apiKey": "!cat /home/taste/.pi/agent/llama-strix-api-key",
       "models": [
         {
           "id": "Qwen 3.8 Flash Next",
           "name": "qwen-next",
-          "reasoning": true,
           "contextWindow": 262144,
-          "maxTokens": 32768
+          "reasoning": true,
+          "maxTokens": 32768,
+          "thinkingLevelMap": {
+            "minimal": "low",
+            "low": "low",
+            "medium": "medium",
+            "high": "xhigh",
+            "max": "xhigh",
+            "xhigh": "xhigh"
+          },
+          "compat": {
+            "supportsStore": false,
+            "supportsDeveloperRole": false,
+            "supportsLongCacheRetention": false,
+            "thinkingFormat": "qwen"
+          }
         }
       ]
     }
