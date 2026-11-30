@@ -1,6 +1,6 @@
 {
-  "lastChangelogVersion": "0.87.1",
-  "defaultThinkingLevel": "high",
+  "lastChangelogVersion": "1.7.0",
+  "defaultThinkingLevel": "xhigh",
   "enableSkillCommands": true,
   "enableInstallTelemetry": false,
   "retry": {
@@ -20,6 +20,13 @@
   "packages": [
     "npm:@ff-labs/pi-fff"
   ],
-  "defaultProvider": "qwen-next",
-  "defaultModel": "Qwen 3.8 Flash Next"
+  "defaultProvider": "framework",
+  "defaultModel": "Qwen 3.8 Flash Next",
+  "defaultTools": [
+    "+codemode"
+  ],
+  "compaction": {
+    "keepRecentTokens": 32768,
+    "reserveTokens": 32768
+  }
 }
